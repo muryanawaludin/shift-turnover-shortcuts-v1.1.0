@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code and results for: Telling Us Why They Left, or Just That They Left? A Shortcut-Aware Evaluation of Explainable Former-Employee Detection from Online Employee Reviews"
+version: 1.1.0
+date-released: 2026-12-18
+license: MIT
+authors:
+  - family-names: Awaludin
+    given-names: Muryan
+    affiliation: "Department of Information Systems, Universitas Dirgantara Marsekal Suryadarma, Jakarta, Indonesia"
+  - name: Prihandoko
+    affiliation: "Doctoral Program in Information Technology, Universitas Gunadarma, Depok, Indonesia"
+  - name: Fitrianingsih
+    affiliation: "Doctoral Program in Information Technology, Universitas Gunadarma, Depok, Indonesia"
+keywords: [people analytics, employee turnover, online employee reviews, shortcut learning, explainable AI, topic modelling]

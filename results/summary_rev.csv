@@ -1,0 +1,31 @@
+model,cond,pr,pr_sd,roc,brier,ece,n
+B0 majority,orig,0.415,0.029,0.5,0.243,0.03,25
+B1 LR ratings,orig,0.52,0.029,0.617,0.233,0.029,25
+B2 LGBM ratings,orig,0.519,0.03,0.619,0.233,0.029,25
+B3 TF-IDF LR (neut),neut,0.579,0.032,0.665,0.223,0.024,25
+B3 TF-IDF LR (orig),orig,0.637,0.032,0.701,0.211,0.02,25
+B4 LDA(10+10) + ratings,neut,0.538,0.032,0.637,0.229,0.022,25
+B4 LDA(10+10) + ratings [orig text],orig,0.54,0.031,0.638,0.229,0.022,25
+B5 BERTopic-style + ratings,neut,0.531,0.032,0.63,0.231,0.025,25
+B5 BERTopic-style + ratings [orig text],orig,0.532,0.032,0.63,0.231,0.025,25
+B6 SBERT mean + ratings,neut,0.562,0.032,0.658,0.224,0.017,25
+B8 shortcut probe,orig,0.522,0.036,0.583,0.235,0.03,25
+SHIFT (k*),neut,0.549,0.031,0.645,0.227,0.019,25
+SHIFT (k*) [orig text],orig,0.606,0.039,0.678,0.218,0.015,25
+SHIFT (k_coh),neut,0.551,0.033,0.648,0.226,0.018,25
+SHIFT (k_coh) [orig text],orig,0.565,0.032,0.656,0.224,0.017,25
+SHIFT - hierarchy (flat k-means),neut,0.55,0.031,0.647,0.227,0.02,25
+SHIFT - pros/cons split,neut,0.544,0.034,0.642,0.228,0.02,25
+SHIFT k=10,neut,0.549,0.031,0.645,0.227,0.019,25
+SHIFT k=10 [orig text],orig,0.556,0.031,0.65,0.226,0.018,25
+SHIFT k=100,neut,0.558,0.032,0.655,0.225,0.017,25
+SHIFT k=100 [orig text],orig,0.609,0.033,0.68,0.217,0.015,25
+SHIFT k=20,neut,0.553,0.032,0.65,0.226,0.018,25
+SHIFT k=20 [orig text],orig,0.569,0.031,0.659,0.224,0.016,25
+SHIFT k=200,neut,0.559,0.031,0.656,0.225,0.017,25
+SHIFT k=200 [orig text],orig,0.62,0.033,0.688,0.215,0.015,25
+SHIFT k=50,neut,0.556,0.031,0.653,0.225,0.017,25
+SHIFT k=50 [orig text],orig,0.592,0.034,0.671,0.22,0.015,25
+SHIFT k=500,neut,0.559,0.031,0.656,0.225,0.017,25
+SHIFT k=500 [orig text],orig,0.625,0.033,0.691,0.214,0.015,25
+SHIFT text only (k*),neut,0.512,0.035,0.607,0.234,0.02,25

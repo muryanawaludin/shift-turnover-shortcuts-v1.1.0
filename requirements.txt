@@ -1,0 +1,14 @@
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+torch==2.15.0
+sentence-transformers==6.3.0
+transformers==5.27.1
+shap==0.54.1
+lemminflect==0.2.4
+umap-learn==0.6.0
+hdbscan==0.8.44
+matplotlib==3.11.2
+openpyxl==3.1.5
